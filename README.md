@@ -71,3 +71,7 @@
 ## Семинар 6: Knowledge_Distillation
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/v3code/MTAI2026-Deep-learning-frameworks-seminars-autumn/blob/main/seminar_6/Knowledge_Distillation.ipynb)
+
+## Семинар 7: Деплой моделей
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/v3code/MTAI2026-Deep-learning-frameworks-seminars-autumn/blob/main/seminar_7/model_deployment.ipynb)
